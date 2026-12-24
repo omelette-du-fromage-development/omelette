@@ -1,0 +1,6 @@
+{
+  "mcpServers": {
+    "Mijn Omelette": { "type": "http", "url": "https://mijn.omelette.nl/mcp" },
+    "Dex": { "type": "http", "url": "https://dex.omelette.nl/mcp" }
+  }
+}
