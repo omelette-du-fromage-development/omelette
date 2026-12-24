@@ -1,7 +1,7 @@
 {
   "name": "omelette",
   "displayName": "Omelette",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "For clients of Omelette du Fromage: manage your products in Mijn Omelette and edit your website with Dex, by chatting with Claude.",
   "author": {
     "name": "Omelette du Fromage",
@@ -13,5 +13,6 @@
   "documentationUrl": "https://mijn.omelette.nl/about",
   "supportUrl": "https://www.omelettedufromage.nl/en/contact/",
   "privacyPolicyUrl": "https://www.omelettedufromage.nl/en/privacyverklaring/",
-  "repository": "https://github.com/itsguus/omelette-claude-plugin"
+  "repository": "https://github.com/omelette-du-fromage-development/omelette",
+  "termsOfServiceUrl": "https://www.omelettedufromage.nl/en/algemene-voorwaarden/"
 }
