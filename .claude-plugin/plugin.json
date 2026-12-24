@@ -1,8 +1,8 @@
 {
   "name": "omelette",
   "displayName": "Omelette",
-  "version": "0.2.2",
-  "description": "For clients of Omelette du Fromage: manage your products in Mijn Omelette and edit your website with Dex, by chatting with Claude.",
+  "version": "0.2.3",
+  "description": "For clients of Omelette du Fromage: view and manage your products in Mijn Omelette and edit your website with Dex. In your name, Claude can publish and delete website content and send requests and emails; it cannot make payments. See the README for the full list.",
   "author": {
     "name": "Omelette du Fromage",
     "url": "https://www.omelettedufromage.nl/en/"
