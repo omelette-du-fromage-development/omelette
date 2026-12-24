@@ -1,13 +1,13 @@
 {
   "name": "omelette",
   "displayName": "Omelette",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "For clients of Omelette du Fromage: manage your products in Mijn Omelette and edit your website with Dex, by chatting with Claude.",
   "author": {
     "name": "Omelette du Fromage",
     "url": "https://www.omelettedufromage.nl/en/"
   },
-  "icon": "./logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "license": "MIT",
   "homepage": "https://www.omelettedufromage.nl/en/",
   "documentationUrl": "https://mijn.omelette.nl/about",
